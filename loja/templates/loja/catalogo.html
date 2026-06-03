@@ -1,0 +1,17 @@
+{% extends 'loja/base.html'%}
+
+{%block title%} Catálogo | PromoTech {%endblock%}
+
+{%block content%}
+
+<section class="catalago"> 
+</section>
+<article>
+    {% for produto in produtos %}
+    <h2>{{ produto.nome }}</h2>
+    <p>{{ produto.descricao}}</p>
+    <p>{{ produto.preco}}</p>
+
+{% endfor %}
+</article>
+{%endblock%}
