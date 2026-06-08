@@ -1,0 +1,37 @@
+{% extends 'loja/base.html'%}
+{% load static %}
+
+{%block title%} Cadastro | PromoTech {%endblock%}
+
+{%block content%}
+
+<section class="Cadastro">
+    <form onsubmit="cadastro(event)" method="get">
+        <article class="info">
+            <fieldset class="form-control mb-3">
+                <legend>Dados Pessoais</legend>
+                <label for="nome">Nome Completo</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome"
+                    title="Digite seu nome completo sem abreviações" class="form-control" required>
+                <label for="idade">Idade</label>
+                <input type="number" name="idade" id="idade" class="form-control" placeholder="Digite sua idade" required>
+            <fieldset class="form-control mb-3">
+                <legend>Contato</legend>
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@gmail.com" class="form-control"
+                    required>
+                <label for="telefone">Telefone</label>
+                <input type="tel" name="telefone" id="telefone" class="form-control" placeholder="(21)99999-9999"
+                    pattern="\(\d{2}\)9\d{4}-\d{4}" title="Formato:(21)99999-9999" required>
+            </fieldset>
+            <button  >Enviar</button>
+
+        </article>
+
+    </form>
+
+    <script src="{% static 'js/scripts.js'%}"></script>
+    <article>
+
+    </article>
+    {%endblock%}
